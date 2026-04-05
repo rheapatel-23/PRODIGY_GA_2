@@ -1,0 +1,15 @@
+# Virtual Environments (DO NOT PUSH TO GITHUB)
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE Folders
+.vscode/
+.idea/
+
+# Generated Output Images (Optional: keep them if you want your friends to see an example, but usually ignored)
+# generated_image.png 
